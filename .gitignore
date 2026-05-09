@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Test / coverage
+coverage/
+.nyc_output/
+.vitest-cache/
+
+# Env (commit .env.example only, never .env*)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Local caches
+.cache/
+.turbo/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vercel (per-project, never templated)
+.vercel/
+
+# Claude session state (if any tools write here)
+.claude/local/
